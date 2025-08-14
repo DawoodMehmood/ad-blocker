@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ad Blocker</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 10px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 5px 10px;
+        }
+
+        #list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        #list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 3px 0;
+            padding: 3px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        #list button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: red;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Ad Blocker</h2>
+    <div id="siteInfo"></div>
+    <button id="toggleBlacklist"></button>
+
+
+    <input type="text" id="domain" placeholder="example.com">
+    <button id="add">Add to Blacklist</button>
+    <button id="adBlocker"></button>
+
+    <ul id="list"></ul>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
